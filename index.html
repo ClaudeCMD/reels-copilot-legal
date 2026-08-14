@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Reels Copilot Analiz — Terms & Privacy</title>
+<style>
+  :root {
+    --bg: #f5f6f2;
+    --bg-raised: #ffffff;
+    --ink: #23261f;
+    --ink-soft: #55594c;
+    --rule: #d8dbcf;
+    --accent: #a5432f;
+    --accent-soft: #c96a52;
+    --mono: #6b6f60;
+  }
+
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #171813;
+      --bg-raised: #1f211a;
+      --ink: #e9e9e2;
+      --ink-soft: #adb0a1;
+      --rule: #35382c;
+      --accent: #d97a5f;
+      --accent-soft: #b9573f;
+      --mono: #868a78;
+    }
+  }
+
+  :root[data-theme="dark"] {
+    --bg: #171813;
+    --bg-raised: #1f211a;
+    --ink: #e9e9e2;
+    --ink-soft: #adb0a1;
+    --rule: #35382c;
+    --accent: #d97a5f;
+    --accent-soft: #b9573f;
+    --mono: #868a78;
+  }
+
+  * { box-sizing: border-box; }
+
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: ui-sans-serif, "Helvetica Neue", Arial, sans-serif;
+    line-height: 1.5;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  .page {
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 64px 24px 96px;
+  }
+
+  header.doc-head {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding-bottom: 32px;
+    margin-bottom: 40px;
+    border-bottom: 1px solid var(--rule);
+  }
+
+  .eyebrow {
+    font-size: 12px;
+    letter-spacing: 0.09em;
+    text-transform: uppercase;
+    color: var(--accent);
+    font-weight: 600;
+  }
+
+  h1 {
+    font-family: ui-serif, Georgia, "Times New Roman", serif;
+    font-size: 34px;
+    font-weight: 500;
+    margin: 0;
+    text-wrap: balance;
+    color: var(--ink);
+  }
+
+  .doc-meta {
+    font-size: 13px;
+    color: var(--mono);
+    font-variant-numeric: tabular-nums;
+  }
+
+  nav.toc {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px 18px;
+    margin-bottom: 48px;
+    font-size: 13px;
+  }
+
+  nav.toc a {
+    color: var(--ink-soft);
+    text-decoration: none;
+    border-bottom: 1px solid transparent;
+  }
+
+  nav.toc a:hover, nav.toc a:focus-visible {
+    color: var(--accent);
+    border-bottom-color: var(--accent-soft);
+  }
+
+  section.doc {
+    margin-bottom: 56px;
+  }
+
+  section.doc > h2.doc-title {
+    font-family: ui-serif, Georgia, "Times New Roman", serif;
+    font-size: 24px;
+    font-weight: 500;
+    margin: 0 0 4px;
+    color: var(--ink);
+  }
+
+  section.doc > p.doc-sub {
+    margin: 0 0 28px;
+    color: var(--ink-soft);
+    font-size: 14px;
+    max-width: 60ch;
+  }
+
+  article {
+    display: flex;
+    flex-direction: column;
+    gap: 22px;
+  }
+
+  .clause {
+    display: grid;
+    grid-template-columns: 34px 1fr;
+    gap: 4px 16px;
+  }
+
+  .clause .num {
+    font-family: ui-serif, Georgia, serif;
+    font-size: 15px;
+    color: var(--accent);
+    font-variant-numeric: tabular-nums;
+    padding-top: 2px;
+  }
+
+  .clause h3 {
+    grid-column: 2;
+    font-size: 15px;
+    font-weight: 600;
+    margin: 0 0 4px;
+    color: var(--ink);
+    font-family: ui-sans-serif, "Helvetica Neue", Arial, sans-serif;
+  }
+
+  .clause p {
+    grid-column: 2;
+    margin: 0;
+    max-width: 62ch;
+    color: var(--ink-soft);
+    font-family: ui-serif, Georgia, "Times New Roman", serif;
+    font-size: 16px;
+    line-height: 1.6;
+  }
+
+  .clause p + p { margin-top: 10px; }
+
+  .clause code, .clause .field {
+    font-family: ui-monospace, "SF Mono", Consolas, monospace;
+    font-size: 0.92em;
+    color: var(--ink);
+    background: var(--bg-raised);
+    border: 1px solid var(--rule);
+    padding: 1px 6px;
+    border-radius: 4px;
+  }
+
+  footer.doc-foot {
+    margin-top: 24px;
+    padding-top: 24px;
+    border-top: 1px solid var(--rule);
+    font-size: 13px;
+    color: var(--mono);
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+
+  a.contact {
+    color: var(--accent);
+  }
+
+  @media (max-width: 520px) {
+    .clause { grid-template-columns: 24px 1fr; gap: 2px 10px; }
+    h1 { font-size: 27px; }
+  }
+</style>
+</head>
+<body>
+<div class="page">
+  <header class="doc-head">
+    <span class="eyebrow">Reels Copilot Analiz</span>
+    <h1>Terms of Service &amp; Privacy Policy</h1>
+    <span class="doc-meta">Last updated 14 August 2026 · Single-user sandbox application</span>
+  </header>
+
+  <nav class="toc">
+    <a href="#terms">Terms of Service</a>
+    <a href="#privacy">Privacy Policy</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <section class="doc" id="terms">
+    <h2 class="doc-title">Terms of Service</h2>
+    <p class="doc-sub">Reels Copilot Analiz is a personal analytics tool used by its single owner to review their own TikTok account's performance.</p>
+    <article>
+      <div class="clause">
+        <span class="num">01</span>
+        <h3>What this application is</h3>
+        <p>Reels Copilot Analiz is a personal-use application built and operated by its owner. It connects to the owner's own TikTok account through TikTok's official API to read basic profile and video statistics for content-strategy review.</p>
+      </div>
+      <div class="clause">
+        <span class="num">02</span>
+        <h3>Who may use it</h3>
+        <p>This application is not distributed publicly and has no other end users. It runs in TikTok's Sandbox environment against a single account the owner has added as a target user.</p>
+      </div>
+      <div class="clause">
+        <span class="num">03</span>
+        <h3>Scope of access</h3>
+        <p>The application requests read-only access: basic profile information, follower and like counts, and per-video engagement counts (views, likes, comments, shares). It does not post, delete, or modify any content on the connected account.</p>
+      </div>
+      <div class="clause">
+        <span class="num">04</span>
+        <h3>Revoking access</h3>
+        <p>The account owner may revoke the application's access at any time from TikTok's own account settings under connected apps. Revocation takes effect immediately.</p>
+      </div>
+      <div class="clause">
+        <span class="num">05</span>
+        <h3>No warranty</h3>
+        <p>This application is provided as a personal tool without warranty of any kind. It is not a commercial product or service offered to third parties.</p>
+      </div>
+    </article>
+  </section>
+
+  <section class="doc" id="privacy">
+    <h2 class="doc-title">Privacy Policy</h2>
+    <p class="doc-sub">What data is read, how it is stored, and who can see it.</p>
+    <article>
+      <div class="clause">
+        <span class="num">01</span>
+        <h3>Data accessed</h3>
+        <p>Via TikTok's official API, the application reads: account profile basics, follower/following/like counts, and per-video statistics (<span class="field">view_count</span>, <span class="field">like_count</span>, <span class="field">comment_count</span>, <span class="field">share_count</span>). No other TikTok users' data is accessed.</p>
+      </div>
+      <div class="clause">
+        <span class="num">02</span>
+        <h3>Where data is stored</h3>
+        <p>All retrieved data is stored locally, on the owner's own device, in a local database used only by this application. Nothing is uploaded to a third-party server or cloud service.</p>
+      </div>
+      <div class="clause">
+        <span class="num">03</span>
+        <h3>Data sharing</h3>
+        <p>Data is never sold, shared, or transferred to any third party. It is used exclusively by the account owner to review their own content's performance.</p>
+      </div>
+      <div class="clause">
+        <span class="num">04</span>
+        <h3>Data retention</h3>
+        <p>Data is retained locally until the owner deletes it or revokes the application's TikTok access. Revoking access stops all further data collection.</p>
+      </div>
+      <div class="clause">
+        <span class="num">05</span>
+        <h3>Advertising</h3>
+        <p>This application does not use the data it reads for advertising, profiling, or any purpose other than the owner's own content-strategy review.</p>
+      </div>
+    </article>
+  </section>
+
+  <footer class="doc-foot" id="contact">
+    <span>Reels Copilot Analiz — personal project</span>
+    <span>Contact: <a class="contact" href="mailto:abdiceber@gmail.com">abdiceber@gmail.com</a></span>
+  </footer>
+</div>
+</body>
+</html>
